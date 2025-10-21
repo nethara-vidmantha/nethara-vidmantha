@@ -9,7 +9,7 @@
 
 - 🌱 I’m currently learning **MERN Stack**
 
-- 👨‍🎓 I’m an undergraduate at **USJP**
+- 👨‍🎓 I’m an undergraduate at **USJ**
 
 - 📫 How to reach me **xnethara@gmail.com**
 
