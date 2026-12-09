@@ -7,11 +7,15 @@
 
 ---
 
-- 🌱 I’m currently learning **MERN Stack**
+- 🌱 Passionate about designing and developing modern, scalable software solutions.
 
-- 👨‍🎓 I’m an undergraduate at **USJ**
+- 👨‍🎓 Interested in Full Stack Development, Software Engineering, and building real-world applications.
 
-- 📫 How to reach me **xnethara@gmail.com**
+- 🚀 Enjoy working with modern technologies across frontend, backend, databases, and cloud platforms.
+  
+- 🛠️ Constantly learning, experimenting, and improving my software development skills.
+
+- 📫 Reach me at **xnethara@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
@@ -21,9 +25,12 @@
 </p>
 
 
+
+
 <h3 align="left">Languages and Tools:</h3>
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,python,php,html,css,react,angular,tailwind,nodejs,express,spring,fastapi,mongodb,mysql,postgres,supabase,sqlite,kotlin,androidstudio,git,github,docker,aws,linux,vscode,idea,postman,figma,jira,arduino&perline=9" />
-</p>
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=c,cpp,cs,java,js,ts,python,php,html,css,react,angular,tailwind,nodejs,express,spring,fastapi,mongodb,mysql,postgres,supabase,sqlite,kotlin,androidstudio,git,github,docker,aws,linux,vscode,idea,postman,figma&perline=11" />
+</div>
+
 
